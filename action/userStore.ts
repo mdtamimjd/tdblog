@@ -9,3 +9,11 @@ export const useAuthStore = create<AuthState>((set) => ({
   isAdmin: false,
   setAdmin: (val) => set({ isAdmin: val }),
 }));
+// type AllPostType = {
+//   post: Array ,
+//   setPost : (val: )
+// }
+// export const allBlogPostDataStore = create((set) => {
+//   post,
+//   setPost : (val) => set({post:val})
+// })

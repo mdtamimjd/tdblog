@@ -32,14 +32,14 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     openGraph: {
       title: post.title,
       description: post.info?.slice(0, 150),
-      images: [post.image],
+      images:`${post.image}`,
     },
 
     twitter: {
       card: "summary_large_image",
       title: post.title,
       description: post.info?.slice(0, 150),
-      images: [post.image],
+      images:`${post.image}`,
     },
   };
 }
