@@ -10,6 +10,7 @@ export async function GET(req: NextRequest, { params }: { params: Promise<{ id: 
         // admin can access private post
         if (mongoose.Types.ObjectId.isValid(id)) {
             const post = await Post.findById(id).lean()
+            console.log("SHow",id,post)
             if (!post) {
                 return NextResponse.json({ ok: false, message: "Post not found" }, { status: 404 })
             }

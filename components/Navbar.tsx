@@ -37,16 +37,15 @@ export default function Navbar() {
       setAdmin(false)
       redirect("/")
     }
-    console.log(res.ok)
   }
 
   return (
-    <div className="w-full h-20 fixed top-0 z-10 bg-transparent backdrop-blur-sm text-black">
+    <div className="w-full text-black h-20 fixed top-0 z-10 bg-transparent backdrop-blur-sm">
       <div className="max-w-6xl mx-auto h-full flex items-center justify-between px-5">
 
         {/* Logo */}
-        <Link href="/" className="font-bold text-xl">
-          Logo
+        <Link href="/" className="font-bold text-xl dark:text-white">
+          Td<b className="text-orange-500">B</b>loger
         </Link>
 
         {/* Nav Links */}
@@ -60,7 +59,7 @@ export default function Navbar() {
                 href={link.path}
                 className={`px-3 py-1 rounded-md transition ${isActive
                     ? "bg-blue-500 text-white"
-                    : "text-black hover:text-blue-500"
+                    : "text-black dark:text-white hover:text-blue-500"
                   }`}
               >
                 {link.name}
